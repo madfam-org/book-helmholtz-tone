@@ -7,7 +7,7 @@
   "usesWasm": false,
   "aspectRatio": "360/226",
   "minHeightPx": 392,
-  "maxPayloadKb": 32,
+  "maxPayloadKb": 48,
   "parameters": {
     "time": {
       "type": "number",
