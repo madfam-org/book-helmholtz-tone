@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "one-fibre-two-tones",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/214",
+  "minHeightPx": 377,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "gap": {
+      "type": "number",
+      "min": 0,
+      "max": 40,
+      "default": 10,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "whole-tone",
+      "label": {
+        "en": "Fig. 59. Two tones a whole Tone apart, and the fibre that lies midway, at 0. Each moves it with a tenth of its force.",
+        "es-MX": "Fig. 59. Dos sonidos a un tono de distancia, y la fibra que queda en medio, en 0. Cada uno la mueve con un décimo de su fuerza."
+      },
+      "params": {
+        "gap": 10
+      },
+      "file": "plates/whole-tone.svg",
+      "format": "svg"
+    },
+    {
+      "id": "semitone",
+      "label": {
+        "en": "Two tones a Semitone apart: the fibre between them is moved strongly by both.",
+        "es-MX": "Dos sonidos a un semitono: ambos mueven con fuerza la fibra de en medio."
+      },
+      "params": {
+        "gap": 5
+      },
+      "file": "plates/semitone.svg",
+      "format": "svg"
+    },
+    {
+      "id": "major-third",
+      "label": {
+        "en": "Two tones a major Third apart: the fibre between them hardly moves.",
+        "es-MX": "Dos sonidos a una tercera mayor: la fibra de en medio apenas se mueve."
+      },
+      "params": {
+        "gap": 20
+      },
+      "file": "plates/major-third.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The curve a d c tells how strongly one of Corti’s fibres vibrates with a tone, by the distance between the tone and the proper tone of the fibre. The parts on the base are fifths of a whole Tone. The fibre lies at 0, and two tones lie at equal distances on either side of it. Two heavy uprights show the force with which each tone moves the fibre. When both sound, the fibre fluctuates between nothing and four times that force. The curve is drawn from the numbers of the book: one tenth at half a Tone. It gives 4/10 for the whole Tone, about 12/10 for the Semitone and 0·108 for the major Third, as printed. For the minor Third it gives 0·188, where the book prints 0·194.",
+      "es-MX": "La curva a d c dice con cuánta fuerza vibra una de las fibras de Corti con un sonido, según la distancia entre el sonido y el tono propio de la fibra. Las partes de la base son quintos de tono. La fibra está en 0, y dos sonidos están a distancias iguales a cada lado. Dos verticales gruesas muestran la fuerza con que cada sonido mueve la fibra. Cuando suenan los dos, la fibra oscila entre nada y cuatro veces esa fuerza. La curva se trazó con los números del libro: un décimo a medio tono. Da 4/10 para el tono, cerca de 12/10 para el semitono y 0·108 para la tercera mayor, como está impreso. Para la tercera menor da 0·188, donde el libro imprime 0·194."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

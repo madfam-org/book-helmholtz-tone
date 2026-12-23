@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "circle-and-curve",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/176",
+  "minHeightPx": 330,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "part": {
+      "type": "number",
+      "min": 0,
+      "max": 12,
+      "default": 2,
+      "step": 0.25
+    }
+  },
+  "plates": [
+    {
+      "id": "twelve-parts",
+      "label": {
+        "en": "Fig. 7. A vibration of the fork on a larger scale. From e to g is one period, in twelve parts. At the end of two parts the point is at the height 2.",
+        "es-MX": "Fig. 7. Una vibración del diapasón a mayor escala. De e a g hay un periodo, en doce partes. Al cabo de dos partes el punto está a la altura 2."
+      },
+      "params": {
+        "part": 2
+      },
+      "file": "plates/twelve-parts.svg",
+      "format": "svg"
+    },
+    {
+      "id": "curve-of-sines",
+      "label": {
+        "en": "Fig. 10. The point goes round the circle about c, and its height, set in order along the line e g, draws the curve of sines.",
+        "es-MX": "Fig. 10. El punto recorre el círculo alrededor de c, y su altura, puesta en orden sobre la línea e g, dibuja la curva de los senos."
+      },
+      "params": {
+        "part": 4
+      },
+      "file": "plates/curve-of-sines.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left a circle about c, parted into twelve. A point goes round it evenly, from 12 by 1, 2 and 3 at the top. At the right the time of one period, from e to g, is parted into twelve as well, and over each part stands the height that the point has on the circle. The ends of these lines make the curve that a tuning-fork draws. Seen from the side, along the line e h, the point would only go up and down between a and b, like a pendulum.",
+      "es-MX": "A la izquierda, un círculo alrededor de c, partido en doce. Un punto lo recorre con paso igual, desde 12 por 1, 2 y 3 arriba. A la derecha, el tiempo de un periodo, de e a g, también está partido en doce, y sobre cada parte se levanta la altura que el punto tiene en el círculo. Los extremos de esas líneas forman la curva que traza un diapasón. Visto de lado, en la línea e h, el punto sólo subiría y bajaría entre a y b, como un péndulo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

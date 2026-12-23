@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "hammer-and-ball",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/158",
+  "minHeightPx": 353,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 20,
+      "default": 6,
+      "step": 0.25
+    },
+    "body": {
+      "type": "enum",
+      "values": [
+        "hammer",
+        "ball",
+        "pendulum"
+      ],
+      "default": "hammer"
+    }
+  },
+  "plates": [
+    {
+      "id": "hammer",
+      "label": {
+        "en": "Fig. 8. The hammer, or a point of a string excited by the bow: slow and even up, sudden down.",
+        "es-MX": "Fig. 8. El martillo, o un punto de una cuerda movida por el arco: sube lento y parejo, cae de golpe."
+      },
+      "params": {
+        "body": "hammer",
+        "time": 6
+      },
+      "file": "plates/hammer.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ball",
+      "label": {
+        "en": "Fig. 9. The ball, struck up again as soon as it comes down.",
+        "es-MX": "Fig. 9. La pelota, golpeada de nuevo en cuanto baja."
+      },
+      "params": {
+        "body": "ball",
+        "time": 6
+      },
+      "file": "plates/ball.svg",
+      "format": "svg"
+    },
+    {
+      "id": "pendulum",
+      "label": {
+        "en": "The pendulum, with the same period and another form.",
+        "es-MX": "El péndulo, con el mismo periodo y otra forma."
+      },
+      "params": {
+        "body": "pendulum",
+        "time": 6
+      },
+      "file": "plates/pendulum.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left a body goes up and down over its base. At the right its height is set over a line of time, with the period in ten parts. The mill hammer, like a string under the bow, rises evenly for nine parts and falls in the tenth. The ball, struck up again as soon as it comes down, rises and falls in the same time and turns with an acute angle at the bottom. A pendulum turns gently above and below. All three have the same period.",
+      "es-MX": "A la izquierda, un cuerpo sube y baja sobre su base. A la derecha, su altura se pone sobre una línea de tiempo, con el periodo en diez partes. El martillo del molino, como una cuerda bajo el arco, sube parejo durante nueve partes y cae en la décima. La pelota, golpeada de nuevo en cuanto baja, sube y baja en el mismo tiempo y da la vuelta abajo en un ángulo agudo. Un péndulo da la vuelta con suavidad arriba y abajo. Los tres tienen el mismo periodo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

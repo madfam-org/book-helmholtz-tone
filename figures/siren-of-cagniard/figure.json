@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "siren-of-cagniard",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/252",
+  "minHeightPx": 424,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "shift": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "open",
+      "label": {
+        "en": "Figs. 2, 3 and 4, drawn as one section. The holes of disc and chest meet, and all let out a puff together.",
+        "es-MX": "Figs. 2, 3 y 4, en un solo corte. Los orificios del disco y de la caja coinciden, y todos dejan salir un soplo."
+      },
+      "params": {
+        "shift": 0
+      },
+      "file": "plates/open.svg",
+      "format": "svg"
+    },
+    {
+      "id": "shut",
+      "label": {
+        "en": "Half a hole’s distance further, the disc covers the holes and the wind is stopped.",
+        "es-MX": "Medio espacio más adelante, el disco tapa los orificios y el viento se corta."
+      },
+      "params": {
+        "shift": 50
+      },
+      "file": "plates/shut.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The siren cut through its holes. The wind comes up the pipe B into the chest A A. The cover of the chest and the disc s s over it have the same number of holes, which slant opposite ways, so the wind pushes the disc along as it leaves. Whenever the holes meet, all of them let out a puff together. On the axle a screw t moves the toothed wheel z of the counter, one tooth for each turn, and the handle h puts it in or out. Drawn after figures 2, 3 and 4 of the book, with fewer parts.",
+      "es-MX": "La sirena cortada por sus orificios. El viento sube por el tubo B a la caja A A. La tapa de la caja y el disco s s que gira encima tienen el mismo número de orificios, inclinados en sentidos opuestos, así que el viento empuja el disco al salir. Cada vez que los orificios coinciden, todos dejan salir un soplo a la vez. En el eje, un tornillo t mueve la rueda dentada z del contador, un diente por vuelta, y la palanca h la conecta o la suelta. Dibujado según las figuras 2, 3 y 4 del libro, con menos piezas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "form-from-partials",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/236",
+  "minHeightPx": 450,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "many": {
+      "type": "number",
+      "min": 1,
+      "max": 24,
+      "default": 5,
+      "step": 1
+    },
+    "form": {
+      "type": "enum",
+      "values": [
+        "hammer",
+        "ball"
+      ],
+      "default": "hammer"
+    }
+  },
+  "plates": [
+    {
+      "id": "hammer-five",
+      "label": {
+        "en": "Five simple vibrations, added, beside the form of fig. 8. The bars are their amplitudes.",
+        "es-MX": "Cinco vibraciones simples, sumadas, junto a la forma de la fig. 8. Las barras son sus amplitudes."
+      },
+      "params": {
+        "form": "hammer",
+        "many": 5
+      },
+      "file": "plates/hammer-five.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hammer-all",
+      "label": {
+        "en": "The same form with twenty-four.",
+        "es-MX": "La misma forma con veinticuatro."
+      },
+      "params": {
+        "form": "hammer",
+        "many": 24
+      },
+      "file": "plates/hammer-all.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ball-three",
+      "label": {
+        "en": "Three simple vibrations, added, beside the form of fig. 9.",
+        "es-MX": "Tres vibraciones simples, sumadas, junto a la forma de la fig. 9."
+      },
+      "params": {
+        "form": "ball",
+        "many": 3
+      },
+      "file": "plates/ball-three.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, the dotted line is the form to be made, fig. 8 or fig. 9 of the book, over two periods. The full line is the sum of the simple vibrations taken so far. Below, a bar for each of them shows its amplitude beside that of the prime. A few round curves already come near the straight lines; the acute angles need the most. The amplitudes fall quickly as the numbers rise. For the hammer, which falls in one tenth of the period, the tenth partial is missing altogether. This edition added the drawing.",
+      "es-MX": "Arriba, la línea punteada es la forma que se busca, la fig. 8 o la fig. 9 del libro, en dos periodos. La línea llena es la suma de las vibraciones simples tomadas hasta ahora. Abajo, una barra por cada una muestra su amplitud junto a la del sonido fundamental. Unas cuantas curvas redondas ya se acercan a las rectas; los ángulos agudos son los que más piden. Las amplitudes bajan pronto al subir los números. En el martillo, que cae en un décimo del periodo, el décimo parcial falta por completo. Esta edición añadió el dibujo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-stones",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/226",
+  "minHeightPx": 392,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 80,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "crossing",
+      "label": {
+        "en": "Two rings of waves that have met. Each keeps its own centre and its own form.",
+        "es-MX": "Dos anillos de ondas que se han encontrado. Cada uno conserva su centro y su forma."
+      },
+      "params": {
+        "time": 80
+      },
+      "file": "plates/crossing.svg",
+      "format": "svg"
+    },
+    {
+      "id": "apart",
+      "label": {
+        "en": "The two rings before they meet.",
+        "es-MX": "Los dos anillos antes de encontrarse."
+      },
+      "params": {
+        "time": 46
+      },
+      "file": "plates/apart.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The water seen from above. Two stones have fallen at the same moment at the two black points. Four crests of a ring of waves run out from each. When the rings meet, they pass through each other: every circle stays a circle about its own stone. A dot marks each place where a crest of one ring lies on a crest of the other. The book has no drawing here; this edition added one.",
+      "es-MX": "El agua vista desde arriba. Dos piedras han caído al mismo tiempo en los dos puntos negros. De cada una salen cuatro crestas de un anillo de ondas. Cuando los anillos se encuentran, se atraviesan: cada círculo sigue siendo un círculo alrededor de su piedra. Un punto marca cada lugar donde una cresta de un anillo cae sobre una cresta del otro. El libro no trae dibujo aquí; esta edición añadió uno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

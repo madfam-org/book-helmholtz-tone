@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "series-of-partials",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/172",
+  "minHeightPx": 325,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 1,
+      "max": 16,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "third",
+      "label": {
+        "en": "The third partial tone of C: the string vibrates in three parts and gives g. On the line below, every Octave is as long as the next.",
+        "es-MX": "El tercer parcial de C: la cuerda vibra en tres partes y da g. En la línea de abajo todas las octavas miden lo mismo."
+      },
+      "params": {
+        "n": 3
+      },
+      "file": "plates/third.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fifth",
+      "label": {
+        "en": "The fifth partial tone, e′: five parts, five times as fast.",
+        "es-MX": "El quinto parcial, e′: cinco partes, cinco veces más rápido."
+      },
+      "params": {
+        "n": 5
+      },
+      "file": "plates/fifth.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, a string that vibrates in as many equal parts as the number of the partial tone. Below, a scale on which every Octave has the same length, with the sixteen partial tones of C in their places. The first steps are wide, an Octave, a Fifth, a Fourth, and they grow narrower as the numbers rise. The letters are those of the book. The seventh, eleventh and thirteenth lie beside the notes of the scale, and carry their number. This edition added the string: the partial tones of a string are the subject of the fifth chapter.",
+      "es-MX": "Arriba, una cuerda que vibra en tantas partes iguales como el número del sonido parcial. Abajo, una escala en la que cada octava tiene el mismo largo, con los dieciséis parciales de C en su lugar. Los primeros pasos son anchos, una octava, una quinta, una cuarta, y se estrechan al subir los números. Las letras son las del libro. El séptimo, el undécimo y el decimotercero quedan junto a las notas de la escala, y llevan su número. La cuerda es de esta edición: los parciales de una cuerda son el tema del quinto capítulo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "wave-and-chip",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/170",
+  "minHeightPx": 322,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 58,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "coming",
+      "label": {
+        "en": "The wave has left the stone and has not yet reached the chip.",
+        "es-MX": "La onda salió de la piedra y aún no llega a la astilla."
+      },
+      "params": {
+        "time": 30
+      },
+      "file": "plates/coming.svg",
+      "format": "svg"
+    },
+    {
+      "id": "passing",
+      "label": {
+        "en": "The wave lifts the chip. The dots are particles of water: each keeps to its own line.",
+        "es-MX": "La onda levanta la astilla. Los puntos son partículas de agua: cada una sigue en su línea."
+      },
+      "params": {
+        "time": 58
+      },
+      "file": "plates/passing.svg",
+      "format": "svg"
+    },
+    {
+      "id": "gone",
+      "label": {
+        "en": "The wave has passed, and the chip rests where it was.",
+        "es-MX": "La onda pasó, y la astilla descansa donde estaba."
+      },
+      "params": {
+        "time": 94
+      },
+      "file": "plates/gone.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The surface of the water seen from the side. A stone has fallen at the left, and a wave goes from it to the right. A chip of wood floats in its way, and dots mark seven particles of water. As the wave passes, the chip and each dot go up and down on their own line and come back. Only the wave goes on. The drawing does not weaken the wave as its ring grows.",
+      "es-MX": "La superficie del agua vista de lado. Una piedra cayó a la izquierda y de ahí sale una onda hacia la derecha. Una astilla flota en su camino, y siete puntos marcan partículas de agua. Al pasar la onda, la astilla y cada punto suben y bajan en su propia línea y regresan. Sólo la onda sigue. El dibujo no debilita la onda al crecer su anillo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

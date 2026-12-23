@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "siren-disc",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/262",
+  "minHeightPx": 483,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 90,
+      "step": 5
+    },
+    "row": {
+      "type": "enum",
+      "values": [
+        "outer",
+        "inner"
+      ],
+      "default": "outer"
+    }
+  },
+  "plates": [
+    {
+      "id": "outer-circle",
+      "label": {
+        "en": "Fig. 1. The siren of Seebeck. Below, one turn of the disc: a quarter turn has let out three puffs of twelve.",
+        "es-MX": "Fig. 1. La sirena de Seebeck. Abajo, una vuelta del disco: en un cuarto de vuelta salieron tres soplos de doce."
+      },
+      "params": {
+        "row": "outer",
+        "turn": 90
+      },
+      "file": "plates/outer-circle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "inner-circle",
+      "label": {
+        "en": "The pipe over the inner circle: the same quarter turn lets out two puffs of eight.",
+        "es-MX": "El tubo sobre el círculo interior: el mismo cuarto de vuelta deja salir dos soplos de ocho."
+      },
+      "params": {
+        "row": "inner",
+        "turn": 90
+      },
+      "file": "plates/inner-circle.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A disc A with twelve holes in its outer circle and eight in its inner one turns about its axle b. A string f f from a larger wheel drives it. A pipe c stands over one of the circles. When a hole comes under the pipe, a puff of air goes through. The line below is one turn of the disc, with a stroke for each puff: twelve for the outer circle and eight for the inner, which is as 3 to 2.",
+      "es-MX": "Un disco A con doce orificios en su círculo exterior y ocho en el interior gira sobre su eje b. Lo mueve una cuerda f f desde una rueda mayor. Un tubo c está sobre uno de los círculos. Cuando un orificio pasa bajo el tubo, sale un soplo de aire. La línea de abajo es una vuelta del disco, con una raya por cada soplo: doce del círculo exterior y ocho del interior, que es como 3 a 2."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

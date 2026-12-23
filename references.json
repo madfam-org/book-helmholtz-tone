@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ellis-1895",
+    "type": "book",
+    "title": "On the Sensations of Tone as a Physiological Basis for the Theory of Music",
+    "edition": "3",
+    "author": [
+      {
+        "family": "Helmholtz",
+        "given": "Hermann von"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Ellis",
+        "given": "Alexander J."
+      }
+    ],
+    "publisher": "Longmans, Green, and Co.",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1895
+        ]
+      ]
+    }
+  },
+  {
+    "id": "scan",
+    "type": "webpage",
+    "title": "On the Sensations of Tone, third English edition, 1895 (scan of the copy of the University of California)",
+    "publisher": "Internet Archive",
+    "URL": "https://archive.org/details/onsensationsofto00helmrich"
+  },
+  {
+    "id": "wellcome",
+    "type": "webpage",
+    "title": "On the Sensations of Tone (scan of the copy of the Wellcome Library)",
+    "publisher": "Internet Archive",
+    "URL": "https://archive.org/details/b28141532"
+  },
+  {
+    "id": "india",
+    "type": "webpage",
+    "title": "On the Sensations of Tone (scan)",
+    "publisher": "Internet Archive",
+    "URL": "https://archive.org/details/india.history.resource.93770"
+  }
+]

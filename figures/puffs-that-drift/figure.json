@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "puffs-that-drift",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/172",
+  "minHeightPx": 325,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "other": {
+      "type": "number",
+      "min": 18,
+      "max": 24,
+      "default": 20,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "eighteen-and-twenty",
+      "label": {
+        "en": "Fig. 57. Eighteen puffs of one tone against twenty of the other. They concur at 1, 3 and 5: two beats.",
+        "es-MX": "Fig. 57. Dieciocho soplos de un sonido contra veinte del otro. Coinciden en 1, 3 y 5: dos pulsaciones."
+      },
+      "params": {
+        "other": 20
+      },
+      "file": "plates/eighteen-and-twenty.svg",
+      "format": "svg"
+    },
+    {
+      "id": "eighteen-and-twenty-two",
+      "label": {
+        "en": "Eighteen against twenty-two: four beats in the same time.",
+        "es-MX": "Dieciocho contra veintidós: cuatro pulsaciones en el mismo tiempo."
+      },
+      "params": {
+        "other": 22
+      },
+      "file": "plates/eighteen-and-twenty-two.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "One line of time. The strokes above it are the puffs of the tone c, eighteen parts in the whole distance. The strokes below are those of the tone d, twenty parts in the book, and any number from 18 to 24 in this figure. At 1, 3 and 5 the strokes stand over each other and the tone is reinforced. At 2 and 4 the strokes of one fall midway between those of the other. The band below, which this edition added, is wide where the prime tone is strong and narrow where it is weak. There are as many beats as the difference between the two numbers.",
+      "es-MX": "Una línea de tiempo. Los trazos de arriba son los soplos del sonido c, dieciocho partes en toda la distancia. Los de abajo son los del sonido d, veinte partes en el libro, y cualquier número de 18 a 24 en esta figura. En 1, 3 y 5 los trazos quedan uno sobre otro y el sonido se refuerza. En 2 y 4 los de uno caen a la mitad de los del otro. La franja de abajo, que esta edición añadió, es ancha donde el sonido fundamental es fuerte y angosta donde es débil. Hay tantas pulsaciones como la diferencia de los dos números."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

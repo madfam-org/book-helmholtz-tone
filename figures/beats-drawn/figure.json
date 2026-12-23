@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "beats-drawn",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/128",
+  "minHeightPx": 270,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "apart": {
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "three-beats",
+      "label": {
+        "en": "In place of fig. 58. The line that a membrane draws under two tones: strong vibration and almost entire rest take turns.",
+        "es-MX": "En lugar de la fig. 58. La línea que traza una membrana con dos sonidos: la vibración fuerte y el reposo casi total se turnan."
+      },
+      "params": {
+        "apart": 3
+      },
+      "file": "plates/three-beats.svg",
+      "format": "svg"
+    },
+    {
+      "id": "six-beats",
+      "label": {
+        "en": "The tones differ twice as much, and the beats come twice as often.",
+        "es-MX": "Los sonidos difieren el doble, y las pulsaciones llegan el doble de seguido."
+      },
+      "params": {
+        "apart": 6
+      },
+      "file": "plates/six-beats.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A wavy line in time. It is the sum of two equal simple tones that differ a little in pitch: 44 vibrations of the first, and a few more of the second, in the length of the drawing. The line swells and dies away as often as the two numbers differ. Fig. 58 of the book is a copy of what a real membrane drew under two organ pipes; this line is computed, and shows the same thing.",
+      "es-MX": "Una línea ondulada en el tiempo. Es la suma de dos sonidos simples iguales que difieren un poco en altura: 44 vibraciones del primero, y algunas más del segundo, en el largo del dibujo. La línea crece y se apaga tantas veces como difieren los dos números. La fig. 58 del libro es copia de lo que trazó una membrana real con dos tubos de órgano; esta línea está calculada, y muestra lo mismo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

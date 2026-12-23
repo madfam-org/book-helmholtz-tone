@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "double-siren",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/250",
+  "minHeightPx": 422,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "handle": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 0,
+      "step": 2.5
+    }
+  },
+  "plates": [
+    {
+      "id": "together",
+      "label": {
+        "en": "In place of fig. 56, a plan. The puffs of both boxes fall together, and all the partial tones are whole.",
+        "es-MX": "En lugar de la fig. 56, un plano. Los soplos de las dos cajas caen juntos, y todos los parciales están enteros."
+      },
+      "params": {
+        "handle": 0
+      },
+      "file": "plates/together.svg",
+      "format": "svg"
+    },
+    {
+      "id": "half-a-right-angle",
+      "label": {
+        "en": "The handle has made half a right angle, and the box a sixth of one. The prime and the third partial vanish; the Octave stays.",
+        "es-MX": "La manivela ha dado medio ángulo recto, y la caja un sexto de uno. El fundamental y el tercer parcial desaparecen; la octava queda."
+      },
+      "params": {
+        "handle": 45
+      },
+      "file": "plates/half-a-right-angle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-quarter",
+      "label": {
+        "en": "The handle has made a quarter of a right angle. The Octave vanishes, and the prime is still there.",
+        "es-MX": "La manivela ha dado un cuarto de ángulo recto. La octava desaparece, y el fundamental sigue ahí."
+      },
+      "params": {
+        "handle": 22.5
+      },
+      "file": "plates/a-quarter.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Instead of the perspective view, fig. 56 of the book, a plan. The outer ring is the lower box a₀, which stands still, with the twelve holes that give g. The inner ring is the upper box a₁, also with twelve, and the handle d on the small wheel e turns it: three turns for one. Below, the puffs of the two boxes in time. At the right, the force of the first four partial tones, against the dotted line of the greatest. After half a right angle of the handle the puffs fall midway: 1 and 3 vanish, 2 and 4 are whole. In one turn of the handle the prime vanishes 4 times, the others 8, 12 and 16 times.",
+      "es-MX": "En vez de la vista en perspectiva, fig. 56 del libro, un plano. El anillo de afuera es la caja inferior a₀, que está quieta, con los doce agujeros que dan g. El de adentro es la caja superior a₁, también con doce, y la mueve la manivela d de la rueda pequeña e: tres vueltas por una. Abajo, los soplos de las dos cajas en el tiempo. A la derecha, la fuerza de los primeros cuatro parciales, contra la línea punteada de la mayor. Tras medio ángulo recto de la manivela los soplos caen a la mitad: 1 y 3 desaparecen, 2 y 4 están enteros. En una vuelta de la manivela el fundamental desaparece 4 veces, y los otros 8, 12 y 16."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

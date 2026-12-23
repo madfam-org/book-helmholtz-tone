@@ -1,0 +1,75 @@
+{
+ "wave-and-chip": [
+  "coming",
+  "passing",
+  "gone"
+ ],
+ "siren-disc": [
+  "outer-circle",
+  "inner-circle"
+ ],
+ "siren-of-cagniard": [
+  "open",
+  "shut"
+ ],
+ "fork-on-paper": [
+  "writing",
+  "silent"
+ ],
+ "circle-and-curve": [
+  "twelve-parts",
+  "curve-of-sines"
+ ],
+ "hammer-and-ball": [
+  "hammer",
+  "ball",
+  "pendulum"
+ ],
+ "series-of-partials": [
+  "third",
+  "fifth"
+ ],
+ "two-stones": [
+  "crossing",
+  "apart"
+ ],
+ "two-tones-added": [
+  "octave",
+  "slid",
+  "mirror",
+  "upside-down",
+  "twelfth",
+  "twelfth-slid"
+ ],
+ "form-from-partials": [
+  "hammer-five",
+  "hammer-all",
+  "ball-three"
+ ],
+ "two-equal-tones": [
+  "in-step",
+  "against"
+ ],
+ "round-a-fork": [
+  "strong",
+  "silent"
+ ],
+ "double-siren": [
+  "together",
+  "half-a-right-angle",
+  "a-quarter"
+ ],
+ "puffs-that-drift": [
+  "eighteen-and-twenty",
+  "eighteen-and-twenty-two"
+ ],
+ "beats-drawn": [
+  "three-beats",
+  "six-beats"
+ ],
+ "one-fibre-two-tones": [
+  "whole-tone",
+  "semitone",
+  "major-third"
+ ]
+}

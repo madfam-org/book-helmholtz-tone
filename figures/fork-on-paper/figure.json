@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "fork-on-paper",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/206",
+  "minHeightPx": 413,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "way": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 72,
+      "step": 1
+    },
+    "swing": {
+      "type": "number",
+      "min": 0,
+      "max": 14,
+      "default": 9,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "writing",
+      "label": {
+        "en": "Fig. 5. The point b writes the vibration of the prong as the fork is carried along. Fig. 6 of the book is such a line, drawn on smoked paper.",
+        "es-MX": "Fig. 5. La punta b escribe la vibración de la rama mientras el diapasón avanza. La fig. 6 del libro es una línea así, trazada en papel ahumado."
+      },
+      "params": {
+        "way": 72,
+        "swing": 9
+      },
+      "file": "plates/writing.svg",
+      "format": "svg"
+    },
+    {
+      "id": "silent",
+      "label": {
+        "en": "The fork is silent, and the point follows the straight line d c.",
+        "es-MX": "El diapasón calla, y la punta sigue la recta d c."
+      },
+      "params": {
+        "way": 72,
+        "swing": 0
+      },
+      "file": "plates/silent.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The prong A of a tuning-fork carries a point b that touches a sheet of paper B B. The fork is carried to the left, as the arrow shows. If it is silent the point draws the dotted straight line d c. If it sounds, the point moves to one side and the other while it goes along, and draws a wavy line. The two prongs move towards each other and apart.",
+      "es-MX": "La rama A de un diapasón lleva una punta b que toca una hoja de papel B B. El diapasón se lleva a la izquierda, como indica la flecha. Si calla, la punta traza la recta punteada d c. Si suena, la punta va a un lado y al otro mientras avanza, y traza una línea ondulada. Las dos ramas se acercan y se separan."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

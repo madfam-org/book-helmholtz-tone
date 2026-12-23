@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-equal-tones",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/226",
+  "minHeightPx": 392,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "phase": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 0,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "in-step",
+      "label": {
+        "en": "Fig. 53. Crest falls on crest. The sum, 3, is twice as high and four times as loud as 1 or 2.",
+        "es-MX": "Fig. 53. Cresta sobre cresta. La suma, 3, es dos veces más alta y cuatro veces más fuerte que 1 o que 2."
+      },
+      "params": {
+        "phase": 0
+      },
+      "file": "plates/in-step.svg",
+      "format": "svg"
+    },
+    {
+      "id": "against",
+      "label": {
+        "en": "Fig. 54. The second tone is moved by half a vibration. Crest falls on trough, and the sum, 6, is a straight line.",
+        "es-MX": "Fig. 54. El segundo sonido se corre media vibración. La cresta cae sobre el valle, y la suma, 6, es una línea recta."
+      },
+      "params": {
+        "phase": 50
+      },
+      "file": "plates/against.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three rows over the same line of time: two equal simple tones, and their sum. With crest on crest, as in fig. 53, the sum has crests twice as high, and since loudness goes by the square, it is four times as loud. With crest on trough, as in fig. 54, the sum is a straight line and there is no sound. The numbers 1 to 6 are those of the two figures. Between these two places, which the book draws, the sum is a tone of middling force.",
+      "es-MX": "Tres renglones sobre la misma línea de tiempo: dos sonidos simples iguales, y su suma. Con cresta sobre cresta, como en la fig. 53, la suma tiene crestas dos veces más altas, y como la fuerza va con el cuadrado, suena cuatro veces más fuerte. Con cresta sobre valle, como en la fig. 54, la suma es una línea recta y no hay sonido. Los números 1 a 6 son los de las dos figuras. Entre estos dos lugares, que son los que dibuja el libro, la suma es un sonido de fuerza mediana."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

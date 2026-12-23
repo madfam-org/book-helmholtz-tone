@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "round-a-fork",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/236",
+  "minHeightPx": 404,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "ear": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 180,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "strong",
+      "label": {
+        "en": "Fig. 55. The ends a and b of a tuning-fork, seen from above. The sound is strong at c, d, e and f, and the dotted lines are places of silence.",
+        "es-MX": "Fig. 55. Los extremos a y b de un diapasón, vistos desde arriba. El sonido es fuerte en c, d, e y f, y las líneas punteadas son lugares de silencio."
+      },
+      "params": {
+        "ear": 180
+      },
+      "file": "plates/strong.svg",
+      "format": "svg"
+    },
+    {
+      "id": "silent",
+      "label": {
+        "en": "The ear in one of the four places of silence.",
+        "es-MX": "El oído en uno de los cuatro lugares de silencio."
+      },
+      "params": {
+        "ear": 135
+      },
+      "file": "plates/silent.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The ends a and b of a tuning-fork, seen from above. The arrows show that the prongs move towards each other at one moment, and so always in opposite directions. Dotted lines at half right angles are the places of silence. Between them, at c, d, e and f, the sound is strong. A circle stands for the ear and can be carried round: it is filled as the sound is strong. The grey lobes are of this edition. They follow the simplest law, the cosine of twice the angle, which holds for long prongs; the text itself says only that the silent planes lie almost at 45°.",
+      "es-MX": "Los extremos a y b de un diapasón, vistos desde arriba. Las flechas indican que en un momento las ramas van una hacia la otra, es decir, siempre en sentidos opuestos. Las líneas punteadas, a medio ángulo recto, son los lugares de silencio. Entre ellas, en c, d, e y f, el sonido es fuerte. Un círculo hace de oído y puede llevarse alrededor: se llena según la fuerza del sonido. Los lóbulos grises son de esta edición. Siguen la ley más simple, el coseno del doble del ángulo, que vale para ramas largas; el texto sólo dice que los planos de silencio están casi a 45°."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

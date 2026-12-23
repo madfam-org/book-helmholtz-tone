@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-tones-added",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/262",
+  "minHeightPx": 529,
+  "maxPayloadKb": 176,
+  "parameters": {
+    "slide": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 0,
+      "step": 5
+    },
+    "high": {
+      "type": "number",
+      "min": 0,
+      "max": 40,
+      "default": 25,
+      "step": 1
+    },
+    "second": {
+      "type": "enum",
+      "values": [
+        "octave",
+        "twelfth"
+      ],
+      "default": "octave"
+    }
+  },
+  "plates": [
+    {
+      "id": "octave",
+      "label": {
+        "en": "Fig. 11, A, B and C. B is an Octave above A, and C is their sum. The dotted line is a copy of A.",
+        "es-MX": "Fig. 11, A, B y C. B está una octava sobre A, y C es su suma. La línea punteada es una copia de A."
+      },
+      "params": {
+        "second": "octave",
+        "slide": 0,
+        "high": 25
+      },
+      "file": "plates/octave.svg",
+      "format": "svg"
+    },
+    {
+      "id": "slid",
+      "label": {
+        "en": "Fig. 11, D. The point e has come under d₁: the crests are narrow and the troughs broad.",
+        "es-MX": "Fig. 11, D. El punto e ha quedado debajo de d₁: las crestas son angostas y los valles anchos."
+      },
+      "params": {
+        "second": "octave",
+        "slide": 25,
+        "high": 25
+      },
+      "file": "plates/slid.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mirror",
+      "label": {
+        "en": "The point e is under d₂, and the sum is C as a mirror shows it.",
+        "es-MX": "El punto e está debajo de d₂, y la suma es C vista en un espejo."
+      },
+      "params": {
+        "second": "octave",
+        "slide": 50,
+        "high": 25
+      },
+      "file": "plates/mirror.svg",
+      "format": "svg"
+    },
+    {
+      "id": "upside-down",
+      "label": {
+        "en": "The point e is under d₃, and the sum is D turned upside-down.",
+        "es-MX": "El punto e está debajo de d₃, y la suma es D puesta de cabeza."
+      },
+      "params": {
+        "second": "octave",
+        "slide": 75,
+        "high": 25
+      },
+      "file": "plates/upside-down.svg",
+      "format": "svg"
+    },
+    {
+      "id": "twelfth",
+      "label": {
+        "en": "Fig. 12, A, B and C. B makes three vibrations to one of A, and the sum has broad crests and broad troughs.",
+        "es-MX": "Fig. 12, A, B y C. B hace tres vibraciones por una de A, y la suma tiene crestas anchas y valles anchos."
+      },
+      "params": {
+        "second": "twelfth",
+        "slide": 0,
+        "high": 13
+      },
+      "file": "plates/twelfth.svg",
+      "format": "svg"
+    },
+    {
+      "id": "twelfth-slid",
+      "label": {
+        "en": "Fig. 12, D. B has been slid half a wave, and the sum has narrow crests and narrow troughs.",
+        "es-MX": "Fig. 12, D. B se ha corrido media onda, y la suma tiene crestas angostas y valles angostos."
+      },
+      "params": {
+        "second": "twelfth",
+        "slide": 50,
+        "high": 13
+      },
+      "file": "plates/twelfth-slid.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three rows over the same line of time, two periods long. A is a simple tone, B a second one an Octave or a Twelfth higher, and the third row is their sum. The dotted curve in the third row is a copy of A: the sum stands as far above or below it as B stands above or below its own line. Two uprights show this at one crest and one trough of B. B can be slid to the right. Its point e then comes under d₁, d₂ and d₃ of A, and the sum takes the forms that the text describes, always with the period of A.",
+      "es-MX": "Tres renglones sobre la misma línea de tiempo, de dos periodos. A es un sonido simple, B otro una octava o una duodécima más alto, y el tercer renglón es su suma. La curva punteada del tercer renglón es una copia de A: la suma queda tan arriba o tan abajo de ella como B de su propia línea. Dos verticales lo muestran en una cresta y un valle de B. B puede correrse a la derecha. Entonces su punto e queda debajo de d₁, d₂ y d₃ de A, y la suma toma las formas que describe el texto, siempre con el periodo de A."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
